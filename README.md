@@ -1,3 +1,5 @@
+
+
 <p align="center"><a href="https://farhanshares.com/projects/laravel-mediaman" target="_blank" title="Laravel MediaMan"><img src="https://raw.githubusercontent.com/FarhanShares/laravel-mediaman/main/docs/assets/mediaman-banner.png" /></a></p>
 
 <p align="center">
@@ -16,7 +18,7 @@ MediaMan is UI agnostic & provides a fluent API to manage your app's media, whic
 ## In a hurry? Here's a quick example
 
 ```php
-$media = MediaUploader::source($request->file->('file'))
+$media = MediaUploader::source($request->file('file'))
             ->useCollection('Posts')
             ->upload();
 
